@@ -1,0 +1,32 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ *
+ * MicrowiseAI 브랜드 팔레트 (blue) 적용.
+ */
+
+/* Light mode — MicrowiseAI blue */
+:root {
+  --ifm-color-primary: #228be6;
+  --ifm-color-primary-dark: #1c7ed6;
+  --ifm-color-primary-darker: #1971c2;
+  --ifm-color-primary-darkest: #1864ab;
+  --ifm-color-primary-light: #339af0;
+  --ifm-color-primary-lighter: #4dabf7;
+  --ifm-color-primary-lightest: #74c0fc;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* Dark mode — lighter MicrowiseAI blue for readability */
+[data-theme='dark'] {
+  --ifm-color-primary: #4dabf7;
+  --ifm-color-primary-dark: #339af0;
+  --ifm-color-primary-darker: #228be6;
+  --ifm-color-primary-darkest: #1c7ed6;
+  --ifm-color-primary-light: #74c0fc;
+  --ifm-color-primary-lighter: #a5d8ff;
+  --ifm-color-primary-lightest: #d0ebff;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}

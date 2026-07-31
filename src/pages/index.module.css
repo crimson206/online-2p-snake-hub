@@ -1,0 +1,132 @@
+/**
+ * CSS files with the .module.css suffix will be treated as CSS modules
+ * and scoped locally.
+ */
+
+.heroBanner {
+  padding: 4rem 0;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(1200px 400px at 20% -10%, #12351f 0%, transparent 60%),
+    linear-gradient(180deg, #0b0f14 0%, #0e141b 100%);
+  color: #e8f0ea;
+}
+
+.heroInner {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.heroText {
+  flex: 1 1 340px;
+  text-align: left;
+}
+
+.heroMedia {
+  flex: 1 1 340px;
+  display: flex;
+  justify-content: center;
+}
+
+.heroEyebrow {
+  display: inline-block;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #4dabf7;
+  background: rgba(77, 171, 247, 0.12);
+  border: 1px solid rgba(77, 171, 247, 0.35);
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.heroTitle {
+  font-size: 3rem;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+  color: #ffffff;
+}
+
+.heroTagline {
+  font-size: 1.15rem;
+  color: #b8c6bd;
+  margin-bottom: 1.75rem;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* --- game mockup --- */
+.mockupWrap {
+  width: 100%;
+  max-width: 380px;
+  background: #0b0f14;
+  border: 1px solid #1e2a36;
+  border-radius: 12px;
+  padding: 0.75rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+}
+
+.scoreboard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.85rem;
+  padding: 0.25rem 0.4rem 0.6rem;
+  letter-spacing: 0.02em;
+}
+
+.scoreP1 {
+  color: #22c55e;
+  font-weight: 700;
+}
+
+.scoreP2 {
+  color: #3b82f6;
+  font-weight: 700;
+}
+
+.scoreTick {
+  color: #7d8b93;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+.board {
+  display: block;
+  border-radius: 8px;
+  border: 1px solid #16202b;
+}
+
+.mockupCaption {
+  margin-top: 0.55rem;
+  text-align: center;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.72rem;
+  color: #6f7d85;
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 2.5rem 1rem;
+  }
+  .heroText {
+    text-align: center;
+  }
+  .buttons {
+    justify-content: center;
+  }
+  .heroTitle {
+    font-size: 2.2rem;
+  }
+}
