@@ -83,7 +83,7 @@ MWD 규약은 코드가 아니라 **재사용 프롬프트 킷**으로 배급된
 
 | 항목 | 내용 |
 |---|---|
-| 사용한 AI 도구 | Claude Code 기반 TDA(매니저 `snake-mgr` + 워커 세션) + 자체 MWD 도구 체계(glpkg / git-nested / cscan / mwd-deps / pkgfind / isesh · imessenger · smon) |
+| 사용한 AI 도구 | Claude Code 기반 TDA(매니저 `snake-mgr` + 워커 세션) + 자체 MWD 도구 체계(glpkg / git-nested / cscan / mwd-deps / pkgfind / isesh · imessenger · smon) <!-- TODO: 모델명/버전·세션 수·개발 기간 --> |
 | 주요 프롬프트/지시 | §3의 프롬프트 킷(컨벤션 · infra · project-structure · glpkg-package · git-nested) — **단발 프롬프트가 아닌, 자동 주입되는 규약 인프라** |
 | 구조 설명 | §2 도구 역할 + §3 부팅 해석 체인 + [레이어 격리 증거](./layering-evidence.md) |
 | 외부 에셋/오픈소스 | Vite · TypeScript · Cloudflare Workers/Durable Objects/D1 · Firebase Auth SDK — 상세는 각 저장소 `package.json` |

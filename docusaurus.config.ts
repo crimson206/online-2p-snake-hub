@@ -27,6 +27,9 @@ const config: Config = {
 
   onBrokenLinks: 'throw',
   markdown: {
+    // Parse .md as CommonMark (allows HTML comment placeholders like
+    // <!-- screenshot: ready -->), .mdx as MDX.
+    format: 'detect',
     hooks: {
       onBrokenMarkdownLinks: 'warn',
     },

@@ -90,4 +90,4 @@ description: cscan으로 126 커밋 / 14 repo를 3개 개발 시대로 분석 �
 > 요지: **AI가 MWD를 택한 덕에 레이어 격리가 publish 경계로 강제됐고, 그 결과가 각 repo 커밋 히스토리에 검증 가능한 증거로 남았다.**
 
 ---
-*생성: hackathon-mgr / 근거: `cscan -g /…/snake-game-2p` (2026-07-31 기준).*
+*근거 데이터: `cscan -g /…/snake-game-2p` (2026-07-31 기준, 14개 독립 repo · 126 커밋). 누구나 재현 가능.*
