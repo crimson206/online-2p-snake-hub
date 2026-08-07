@@ -51,7 +51,7 @@ description: Online 2P Snake — AI 에이전트가 설계·구현·테스트·�
 ### TDA (Top-Down Agent) 오케스트레이션
 - **매니저 세션 `snake-mgr`** 가 설계·태스크 분해·배포 판단을 맡고, **워커 세션**들에 실제 구현을 위임.
 - 세션 간 메시징으로 태스크 전달·검증. **커밋 작성 주체도 AI 매니저** → 커밋 히스토리 자체가 AI 개발의 증거.
-- **개발 규모:** <!-- TODO: AI 모델명/버전(예: Claude ...), 워커 세션 수, 대략 개발 기간 --> (14개 저장소 · 총 126 커밋 · 개발 시대 3개(E1~E3), 상세는 [레이어 격리 증거](./layering-evidence.md)).
+- **개발 규모:** **총 40개 세션**(매니저 `snake-mgr` 1 + 워커 세션 39, 역할별 분화: core·engine·web·signaling·net·leaderboard·quickmatch·e2e·infra·deploy 등) · **14개 저장소** · **총 126 커밋** · 개발 시대 3개(**E1 로컬 게임 2026-03 → E2 권위 서버 온라인 재구축 2026-06 → E3 2~4P 확장 2026-07**), 상세는 [레이어 격리 증거](./layering-evidence.md).
 
 ### MWD (Microwise Development)
 - **설계-우선:** `architecture/` 를 별도 저장소·SSOT로 두고 도메인/프로토콜 문서를 먼저 확정 후 구현.
@@ -69,7 +69,7 @@ description: Online 2P Snake — AI 에이전트가 설계·구현·테스트·�
 
 ## AI 도구 & 프롬프트
 
-- **사용 AI 도구:** Claude Code 기반 TDA(매니저+워커) + 자체 MWD 도구 체계. <!-- TODO: 모델명/버전 명시 -->
+- **사용 AI 도구:** **Claude Code (Anthropic Claude)** 기반 TDA(매니저+워커) + 자체 MWD 도구 체계.
 - **주요 프롬프트/지시:** 단발 프롬프트가 아니라 **자동 주입되는 규약 킷** — 원문 발췌 및 전체는 **[MWD 도구 & AI 자동화 프롬프트](./mwd-toolchain.md)** 문서 참고.
 - 대표 지시 예: *"Each package = separate repo (required)"*, *"Use gitdot syntax"*, *"If git is not clean, make a conventional commit first, then glpkg publish"*.
 
