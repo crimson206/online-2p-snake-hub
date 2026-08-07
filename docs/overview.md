@@ -22,7 +22,7 @@ description: Online 2P Snake — AI 에이전트가 설계·구현·테스트·�
 
 ## 이 hub는 무엇인가
 
-이 프로젝트는 **모노레포가 아니라 MWD(Multi-package Workspace Development)** — 기능이 **14개의 독립 GitLab 저장소**로 분리돼 있다. 이 hub 사이트는 전체를 한눈에 파악할 수 있도록:
+이 프로젝트는 **모노레포가 아니라 MWD(Microwise Development)** — 기능이 **14개의 독립 GitLab 저장소**로 분리돼 있다. 이 hub 사이트는 전체를 한눈에 파악할 수 있도록:
 
 1. 14개 저장소의 소스를 **한곳에 모아두고**,
 2. 동시에 **각 GitLab 원본 URL을 전부 명시**하며([저장소 지도](./repo-map.md) 참고),
@@ -53,7 +53,7 @@ description: Online 2P Snake — AI 에이전트가 설계·구현·테스트·�
 - 세션 간 메시징으로 태스크 전달·검증. **커밋 작성 주체도 AI 매니저** → 커밋 히스토리 자체가 AI 개발의 증거.
 - **개발 규모:** <!-- TODO: AI 모델명/버전(예: Claude ...), 워커 세션 수, 대략 개발 기간 --> (14개 저장소 · 총 126 커밋 · 개발 시대 3개(E1~E3), 상세는 [레이어 격리 증거](./layering-evidence.md)).
 
-### MWD (Multi-package Workspace Development)
+### MWD (Microwise Development)
 - **설계-우선:** `architecture/` 를 별도 저장소·SSOT로 두고 도메인/프로토콜 문서를 먼저 확정 후 구현.
 - **각 패키지 = 독립 저장소**, 루트 `.git` 없음, **gitdot 네이밍**(`snake-game-2p.core` …), **glpkg 증분 배포**(core 0.1.0→0.3.0 등), `git-nested` 로 전체 감독.
 - **DDD:** `core` 는 프레임워크 독립 순수 도메인. **플러그블 네트코드:** `netcode-core` 계약 + `raw`/`interpolated` 전략 교체.
