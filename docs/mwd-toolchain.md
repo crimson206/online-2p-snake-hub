@@ -24,7 +24,7 @@ description: MWD식 개발을 AI가 자동으로 수행하도록 사전 구축�
 | 도구 | 역할 | MWD에서의 의미 |
 |------|------|----------------|
 | **glpkg** | GitLab Package Manager — `install` / `publish`(`--bump patch\|minor\|major`, 기본 `--git-tag`+`--push`) / `repo create` / `registry` / `config`(토큰·scope) | **publish 경계**의 실체. 패키지를 버전으로만 소비하게 강제 → 레이어 격리의 물리적 강제 장치 |
-| **pkgfind** | 로컬 워크스페이스 + 원격 GitLab 레지스트리 통합 패키지 검색. `package.json`/`skit.json`/`snapshot.json` 등 메타 지원 | 14개 분산 repo에서 "그 패키지 어디 있지/어느 버전이지"를 즉시 해소 |
+| **pkgfind** | 로컬 워크스페이스 + 원격 GitLab 레지스트리 통합 패키지 검색. `package.json`/`skit.json`/`snapshot.json` 등 메타 지원 | 20개 분산 repo에서 "그 패키지 어디 있지/어느 버전이지"를 즉시 해소 |
 | **git-nested** | 중첩 git repo 일괄 스캔(`scan --include-clean -b -u`, `●`변경/`○`clean, JSON) | 루트 .git 없는 MWD 전체 상태를 한 눈에 — 워크스페이스 감독 |
 | **cscan** | 디렉터리 하위 전 repo 커밋 히스토리 추출(`-g` repo별 그룹, `--since/--until`, json) | 레이어별 개발 흐름·격리를 **감사 가능**하게 (→ [레이어 격리 증거](./layering-evidence.md)가 이 도구 산출물) |
 | **mwd-deps** | 레지스트리 의존성 분석 — `tree` / `impact`(변경 영향도) / `circular` / `dependents` / `sync-check`(버전 불일치) / `conflict` | 분산 패키지의 의존 그래프·영향도를 관리. cross-cutting 변경 전 파급 확인 |

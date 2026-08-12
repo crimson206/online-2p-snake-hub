@@ -19,6 +19,7 @@ const sidebars: SidebarsConfig = {
         'repo-map',
         'layering-evidence',
         'mwd-toolchain',
+        'ai-opponent',
         'about-game',
       ],
     },

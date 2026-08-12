@@ -4,7 +4,7 @@ title: 개발 개요 — AI 오케스트레이션 × MWD
 sidebar_label: 개발 개요
 sidebar_position: 1
 slug: /
-description: Online 2P Snake — AI 에이전트가 설계·구현·테스트·배포까지 스스로 오케스트레이션한 14개 독립 저장소(MWD) 시스템.
+description: Online 2P Snake — AI 에이전트가 설계·구현·테스트·배포까지 스스로 오케스트레이션한 20개 독립 저장소(MWD) 시스템. AI 상대(DL-AI) 포함.
 ---
 
 # 🐍 Online 2P Snake — AI가 오케스트레이션한 실시간 멀티플레이 게임
@@ -12,19 +12,19 @@ description: Online 2P Snake — AI 에이전트가 설계·구현·테스트·�
 이 문서는 특정 제품을 소개하는 글이 아니라, **실제로 동작하는 중간 규모 프로젝트를 AI 에이전트 오케스트레이션과 MWD 방식으로 개발한 과정을 기록한 케이스 스터디**다. 아키텍처, 레이어 격리, 도구 체계, 자동화 프롬프트를 따라가며 이 방식이 **실제 코드베이스에서 어떻게 작동하는지** 보여준다. 게임(실시간 온라인 2인 스네이크)은 그 방법론을 드러내는 소재일 뿐이다.
 
 > 브라우저에서 바로 즐기는 **권위 서버 기반 실시간 온라인 2인 스네이크**.
-> 단순 게임을 넘어, **AI 에이전트가 설계–구현–테스트–배포까지 스스로 오케스트레이션**해 만든 **14개 독립 저장소(MWD)** 시스템이다.
+> 단순 게임을 넘어, **AI 에이전트가 설계–구현–테스트–배포까지 스스로 오케스트레이션**해 만든 **20개 독립 저장소(MWD)** 시스템이다. 최근 **AI 상대(DL-AI)** 트랙을 추가해, AI가 개발 과정뿐 아니라 **제품 안(플레이 상대)에도** 들어갔다.
 
 - ▶ **플레이 (설치 불필요):** [https://snake.microwiseai.com](https://snake.microwiseai.com)
-- 모드: **1P** · **2P-로컬**(키보드 1개) · **2P-온라인**(권위 서버 · 매치메이킹 · 리더보드)
-- 스택: TypeScript · Vite(PWA/Canvas) · Cloudflare Workers·Durable Objects·D1 · Firebase Auth
+- 모드: **1P** · **2P-로컬**(키보드 1개) · **2P-온라인**(권위 서버 · 매치메이킹 · 리더보드) · **vs AI**(규칙기반 난이도 + 심층강화학습 브레인 — [AI 상대](./ai-opponent.md))
+- 스택: TypeScript · Vite(PWA/Canvas) · Cloudflare Workers·Durable Objects·D1 · Firebase Auth · **TensorFlow.js(DQN)**
 
 ---
 
 ## 이 hub는 무엇인가
 
-이 프로젝트는 **모노레포가 아니라 MWD(Microwise Development)** — 기능이 **14개의 독립 GitLab 저장소**로 분리돼 있다. 이 hub 사이트는 전체를 한눈에 파악할 수 있도록:
+이 프로젝트는 **모노레포가 아니라 MWD(Microwise Development)** — 기능이 **20개의 독립 GitLab 저장소**(핵심·온라인 인프라 + 🤖 AI 상대 트랙)로 분리돼 있다. 이 hub 사이트는 전체를 한눈에 파악할 수 있도록:
 
-1. 14개 저장소의 소스를 **한곳에 모아두고**,
+1. 20개 저장소의 소스를 **한곳에 모아두고**,
 2. 동시에 **각 GitLab 원본 URL을 전부 명시**하며([저장소 지도](./repo-map.md) 참고),
 3. **"어떻게 개발했나"(AI 오케스트레이션 + MWD)** 를 문서로 설명한다.
 
@@ -51,7 +51,7 @@ description: Online 2P Snake — AI 에이전트가 설계·구현·테스트·�
 ### TDA (Top-Down Agent) 오케스트레이션
 - **매니저 세션 `snake-mgr`** 가 설계·태스크 분해·배포 판단을 맡고, **워커 세션**들에 실제 구현을 위임.
 - 세션 간 메시징으로 태스크 전달·검증. **커밋 작성 주체도 AI 매니저** → 커밋 히스토리 자체가 AI 개발의 증거.
-- **개발 규모:** **총 40개 세션**(매니저 `snake-mgr` 1 + 워커 세션 39, 역할별 분화: core·engine·web·signaling·net·leaderboard·quickmatch·e2e·infra·deploy 등) · **14개 저장소** · **총 126 커밋** · 개발 시대 3개(**E1 로컬 게임 2026-03 → E2 권위 서버 온라인 재구축 2026-06 → E3 2~4P 확장 2026-07**), 상세는 [레이어 격리 증거](./layering-evidence.md).
+- **개발 규모:** **총 40개 세션**(매니저 `snake-mgr` 1 + 워커 세션 39, 역할별 분화: core·engine·web·signaling·net·leaderboard·quickmatch·e2e·infra·deploy 등) · **20개 저장소** · 개발 시대 4개(**E1 로컬 게임 2026-03 → E2 권위 서버 온라인 재구축 2026-06 → E3 2~4P 확장 2026-07 → E4 🤖 AI 상대(DL-AI) 트랙 2026-08**), 상세는 [레이어 격리 증거](./layering-evidence.md) · [AI 상대](./ai-opponent.md). (세션·커밋 실측은 E1–E3 코어 빌드 기준 40세션·126커밋.)
 
 ### MWD (Microwise Development)
 - **설계-우선:** `architecture/` 를 별도 저장소·SSOT로 두고 도메인/프로토콜 문서를 먼저 확정 후 구현.
