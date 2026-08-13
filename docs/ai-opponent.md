@@ -48,7 +48,7 @@ createPolicy('learned', { predict })  // LearnedPolicy (tfjs Q-예측기 주입)
 - **평가:** `eval.mjs` · `eval2p.mjs` · `mideval.mjs` 로 체크포인트별 성능 측정.
 - **산출물:** `checkpoints/`의 tfjs 모델(`model` · `model1pb` · `model2p` · `model2p_v4`) — `model.json` + `weights.bin`.
 
-> **재현:** `npm install && npm run smoke`(빠른 점검) 또는 `npm run train`(정식 학습). 학습 코드·환경·보상·평가가 전부 public이라 심사자가 **모델 산출 과정을 그대로 재현**할 수 있다. (체크포인트 바이너리는 `snake-ai`/웹 번들에 탑재되어 배포된다.)
+> **재현:** `npm install && npm run smoke`(빠른 점검) 또는 `npm run train`(정식 학습). 학습 코드·환경·보상·평가가 전부 public이라 누구나 **모델 산출 과정을 그대로 재현**할 수 있다. (체크포인트 바이너리는 `snake-ai`/웹 번들에 탑재되어 배포된다.)
 
 ---
 
@@ -62,7 +62,7 @@ createPolicy('learned', { predict })  // LearnedPolicy (tfjs Q-예측기 주입)
 
 ---
 
-## 왜 이 구조인가 (심사 관점)
+## 왜 이 구조인가 (설계 관점)
 
 - **AI가 개발 도구에 그치지 않고 제품 기능이 된다** — 개발 과정 AI(TDA) + 제품 내 AI(DL 상대)로 축이 둘.
 - **재현 가능성** — 규칙기반은 코드만으로, 학습기반은 학습 하니스+환경+평가까지 전부 public.
