@@ -70,6 +70,7 @@ description: Online 2P Snake — AI 에이전트가 설계·구현·테스트·�
 ## AI 도구 & 프롬프트
 
 - **사용 AI 도구:** **Claude Code (Anthropic Claude)** 기반 TDA(매니저+워커) + 자체 MWD 도구 체계.
+- **🛠️ AI 개발도구 데모 영상:** TDA 세션 도구(isesh·imessenger·smon·ilogsession)를 실제로 운영하는 모습 — [https://youtu.be/xO7QLipJWug](https://youtu.be/xO7QLipJWug) (임베드는 [MWD 도구 & AI 자동화 프롬프트](./mwd-toolchain.md) 문서 참고).
 - **주요 프롬프트/지시:** 단발 프롬프트가 아니라 **자동 주입되는 규약 킷** — 원문 발췌 및 전체는 **[MWD 도구 & AI 자동화 프롬프트](./mwd-toolchain.md)** 문서 참고.
 - 대표 지시 예: *"Each package = separate repo (required)"*, *"Use gitdot syntax"*, *"If git is not clean, make a conventional commit first, then glpkg publish"*.
 

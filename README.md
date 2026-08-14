@@ -5,6 +5,7 @@
 - ▶ **플레이(안정/prod):** https://snake.microwiseai.com
 - 📖 **케이스스터디 사이트(개발 과정 상세):** https://crimson206.github.io/online-2p-snake-hub/
 - 🎥 **플레이 영상:** https://youtu.be/SYkz5gn9Ilo
+- 🛠️ **AI 개발도구 데모(TDA 세션 도구 · MicrowiseAI):** https://youtu.be/xO7QLipJWug — 스네이크 개발에 실제로 쓴 AI 오케스트레이션 도구(isesh·imessenger·smon·ilogsession)의 시각 증거
 
 모드 — **1P** / **2P 로컬**(키보드 1개) / **2P 온라인**(권위 서버) / **vs AI**(규칙기반 난이도 + 심층강화학습 브레인). 스택: TypeScript + Vite(Canvas·PWA·모바일) / Cloudflare Workers·Durable Objects·D1 / Firebase Auth / TensorFlow.js(DQN).
 

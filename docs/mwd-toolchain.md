@@ -35,6 +35,22 @@ description: MWD식 개발을 AI가 자동으로 수행하도록 사전 구축�
 
 > 핵심: 이 도구들은 **cross-cutting 변경의 조율 비용을 흡수**한다. 다중 repo 원자적 릴리즈(glpkg), 전체 상태(git-nested), 영향도(mwd-deps), 히스토리(cscan)가 한 흐름으로 묶여 MWD의 오버헤드를 상수화한다.
 
+### ▶ 데모 영상 — TDA 세션 도구 (isesh·imessenger·smon·ilogsession)
+
+위 표의 **TDA 세션 도구**(isesh·imessenger·smon·ilogsession)를 실제로 어떻게 운영하는지 보여주는 데모다. CLI AI 에이전트들을 **하나의 관리되는 팀**으로 띄우고 매니저→워커로 태스크를 위임·모니터링하는 흐름 — 즉 "어떤 AI 도구로 이 프로젝트를 개발했나"의 시각 증거.
+
+<div style={{position: 'relative', paddingBottom: '56.25%', height: 0, overflow: 'hidden', maxWidth: '100%', margin: '1rem 0'}}>
+  <iframe
+    src="https://www.youtube.com/embed/xO7QLipJWug"
+    title="Integrated Session Tools — run your CLI AI agents as one managed team (+ new Rooms) · MicrowiseAI"
+    style={{position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', border: 0}}
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+  />
+</div>
+
+> 영상: *Integrated Session Tools — run your CLI AI agents as one managed team (+ new Rooms)* (MicrowiseAI) — https://youtu.be/xO7QLipJWug
+
 ---
 
 ## 3. AI가 도구를 "알아서" 쓰게 만든 프롬프트 킷 (skit kits / 내부 프롬프트)
